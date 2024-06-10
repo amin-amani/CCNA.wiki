@@ -1,5 +1,5 @@
 https://live.arjang.ac.ir/pdxgers0fzbs/?proto=true
-00:47:
+00:47 00:56
 
 
 
